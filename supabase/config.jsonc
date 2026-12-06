@@ -1,0 +1,22 @@
+{
+  "$schema": "https://supabase.com/schemas/config/v1.json",
+  "project_id": "merons-world",
+  "functions": {
+    // The public read-only MCP server. No Supabase JWT: the tools only read
+    // generated portfolio content, and the function applies its own per-IP
+    // rate limit.
+    "mcp": {
+      "verify_jwt": false
+    },
+    // Owner-only MCP server. Authentication is a long random bearer token
+    // stored in Supabase secrets, not a Supabase user token.
+    "mcp-admin": {
+      "verify_jwt": false
+    },
+    // Public contact endpoint. The publishable key is checked by
+    // withSupabase({ auth: "publishable" }) inside the function.
+    "send-contact-email": {
+      "verify_jwt": false
+    }
+  }
+}

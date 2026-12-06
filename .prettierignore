@@ -1,0 +1,6 @@
+# The embedded plain portfolio must stay byte-for-byte identical.
+src/plain/plain.html
+legacy/
+dist/
+dist-test/
+node_modules/

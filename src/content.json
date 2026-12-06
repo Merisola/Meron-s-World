@@ -1,0 +1,308 @@
+{
+  "site": {
+    "name": "Meron",
+    "title": "Meron — Technical Project Manager",
+    "footer": "Designed and built by Meron. Addis Ababa."
+  },
+  "nav": [
+    {
+      "label": "About",
+      "href": "#about"
+    },
+    {
+      "label": "Work",
+      "href": "#work"
+    },
+    {
+      "label": "Skills",
+      "href": "#skills"
+    },
+    {
+      "label": "Proof",
+      "href": "#proof"
+    },
+    {
+      "label": "Contact",
+      "href": "#contact"
+    }
+  ],
+  "hero": {
+    "lines": [
+      "I connect",
+      "Addis, Stockholm",
+      "and Rome."
+    ],
+    "lede1": "Technical project manager. I",
+    "words": [
+      "translate",
+      "plan",
+      "ship",
+      "mentor",
+      "debug",
+      "connect"
+    ],
+    "lede2": "for a living. I started in biomedical engineering and learned to code. I turn international strategy into shipped software with a local engineering team.",
+    "zones": [
+      {
+        "label": "Addis Ababa",
+        "tz": "Africa/Addis_Ababa"
+      },
+      {
+        "label": "Stockholm",
+        "tz": "Europe/Stockholm"
+      },
+      {
+        "label": "Rome",
+        "tz": "Europe/Rome"
+      }
+    ],
+    "cta1": "See my work",
+    "cta2": "Hire me",
+    "note": "Looking for: senior PM roles at international product companies.",
+    "cube": [
+      "Plan",
+      "Ship",
+      "Translate",
+      "Lead",
+      "Code",
+      "Mentor"
+    ],
+    "hint": "Drag the cube. It spins when you leave it alone."
+  },
+  "about": {
+    "title": "How I got here",
+    "caption": "Biomedical → Code → Bridge",
+    "chapters": [
+      {
+        "h": "Bodies and systems",
+        "p": "I studied biomedical engineering at Addis Ababa University. It taught me to break complex systems into parts and to respect the person on the other end."
+      },
+      {
+        "h": "Learning to build",
+        "p": "A full-stack certificate from Evangadi Tech (MERN, Next.js, Tailwind) let me build products myself. I still do, including side projects like Birrwise."
+      },
+      {
+        "h": "Becoming the bridge",
+        "p": "At Aspio I sit between the Ethiopian dev team and leadership in Sweden and Italy. I translate in three senses: language, priorities, and technical risk."
+      }
+    ]
+  },
+  "marquee": [
+    "Plan",
+    "Ship",
+    "Translate",
+    "Repeat"
+  ],
+  "work": {
+    "title": "Selected work",
+    "projects": [
+      {
+        "t": "Birrwise",
+        "tag": "Product · Full-stack",
+        "s": "A budgeting app built around an Ethiopian pay cycle.",
+        "g1": "#F2B705",
+        "g2": "#7C9CFF",
+        "ctx": "Most budgeting tools assume monthly pay and dollars. My own pay cycle runs from the 7th and my money is in birr.",
+        "problem": "I could not see where a pay cycle’s money went, or plan bills and transport against it.",
+        "process": "Mapped my real spending, scoped an MVP, built and deployed it on Vercel, then added an MCP endpoint so Claude can read it.",
+        "role": "Product owner, designer and developer.",
+        "outcome": "[Add a measurable result: hours saved, bills tracked, savings change.]",
+        "link": "https://example.com/birrwise",
+        "linkLabel": "See the project",
+        "images": [],
+        "year": "2026",
+        "tools": [
+          "Web app",
+          "Vercel",
+          "MCP"
+        ],
+        "team": "Solo"
+      },
+      {
+        "t": "Aspio delivery bridge",
+        "tag": "Project management",
+        "s": "Keeping an Ethiopian dev team and a Swedish-Italian leadership in sync.",
+        "g1": "#7C9CFF",
+        "g2": "#171A44",
+        "ctx": "A SaaS startup with developers in Addis and decision-makers in Sweden and Italy.",
+        "problem": "Priorities and technical constraints were getting lost between time zones and cultures.",
+        "process": "[Describe your rituals: planning cadence, reporting, escalation, how you translate requirements.]",
+        "role": "Operational and technical bridge between both sides.",
+        "outcome": "[Add numbers: release cadence, cycle time, fewer blockers.]",
+        "link": "https://example.com/aspio-delivery",
+        "linkLabel": "See the project",
+        "images": [],
+        "year": "Ongoing",
+        "tools": [],
+        "team": "Dev team in Addis with leadership in Sweden and Italy"
+      },
+      {
+        "t": "Anchor Tab",
+        "tag": "Tool · Productivity",
+        "s": "A new-tab page with a focus timer, tasks and parked thoughts.",
+        "g1": "#171A44",
+        "g2": "#F2B705",
+        "ctx": "I lose focus between tasks, and forget what I study.",
+        "problem": "No single place for what to do now and what to do later.",
+        "process": "Designed features from my own daily friction, then shipped a single HTML file.",
+        "role": "Designer and developer.",
+        "outcome": "[Add how you use it daily and what changed.]",
+        "link": "https://example.com/anchor-tab",
+        "linkLabel": "See the project",
+        "images": [],
+        "year": "2026",
+        "tools": [
+          "HTML",
+          "CSS",
+          "JavaScript"
+        ],
+        "team": "Solo"
+      }
+    ]
+  },
+  "skills": {
+    "title": "What I bring",
+    "note": "Self-rated, so I’m obviously biased. Ask me for receipts.",
+    "items": [
+      {
+        "n": "Project management",
+        "v": 90,
+        "color": "#F2B705"
+      },
+      {
+        "n": "Full-stack dev",
+        "v": 80,
+        "color": "#7C9CFF"
+      },
+      {
+        "n": "Cross-cultural comms",
+        "v": 92,
+        "color": "#FF7A90"
+      },
+      {
+        "n": "Translation (EN/AM/TI)",
+        "v": 88,
+        "color": "#5CD6A4"
+      },
+      {
+        "n": "Biomedical eng.",
+        "v": 70,
+        "color": "#B58CFF"
+      },
+      {
+        "n": "Graphic design",
+        "v": 65,
+        "color": "#FFA24C"
+      }
+    ]
+  },
+  "proof": {
+    "title": "Proof",
+    "credsTitle": "Credentials",
+    "creds": [
+      "B.S. Biomedical Engineering, Addis Ababa University",
+      "Full-stack development certificate, Evangadi Tech",
+      "Diploma in English Language",
+      "ALX coursework"
+    ],
+    "resumeLabel": "Download resume",
+    "resumeUrl": "#",
+    "quotesTitle": "What colleagues say",
+    "quotes": [
+      "[Add a real quote from a leader at Aspio. Name, role.]",
+      "[Add a quote from a developer you worked with, or someone you mentor.]"
+    ]
+  },
+  "contact": {
+    "title": "Let’s build something that crosses borders.",
+    "text": "Open to senior PM roles and product conversations. I reply within two working days.",
+    "email": "meronsolomondana@gmail.com",
+    "links": [
+      {
+        "label": "LinkedIn",
+        "url": "#"
+      },
+      {
+        "label": "GitHub",
+        "url": "#"
+      }
+    ],
+    "form": {
+      "eyebrow": "Contact",
+      "name": "Your name",
+      "email": "Your email",
+      "message": "What would you like to build?",
+      "send": "Send message",
+      "subject": "Hello Meron"
+    }
+  },
+  "facts": [
+    "I translate English to Amharic and Tigrinya.",
+    "I studied biomedical engineering before writing code.",
+    "My stack: MERN, Next.js and Tailwind.",
+    "I mentor people who are breaking into tech.",
+    "I built my own budgeting app, Birrwise.",
+    "My team spans Ethiopia, Sweden and Italy.",
+    "I also do graphic design."
+  ],
+  "world": {
+    "intro": {
+      "title": "Meron’s\nWorld",
+      "text": "Welcome to my world. Four stations, seven shy sparks and one beacon that’s playing hard to get. Touch everything. Break nothing.",
+      "note": "Move with WASD or arrow keys. On a trackpad: swipe with two fingers to orbit and tilt the camera, pinch to zoom, and just move the cursor to walk toward it. Clicking still works too. On touch, use the stick, tap the ground, pinch to zoom, drag with two fingers to orbit and tap Jump to leap. Keys 1, 2, 3 and Q, E also change the view. Space jumps.",
+      "start": "Press start",
+      "alt": "Skip the game and read the page"
+    },
+    "plainButton": "Read as a normal page",
+    "stations": {
+      "about": "Bridge HQ",
+      "work": "Gallery",
+      "skills": "Skill Towers",
+      "proof": "Trophy Shelf",
+      "contact": "The Beacon"
+    },
+    "about": [
+      "Hi, I’m Meron. I live in the gap between a dev team in Addis and leadership in Sweden and Italy, and I make sure nothing falls into it.",
+      "Biomedical engineer turned coder turned project manager. Yes, it was a detour. No, I’m not sorry."
+    ],
+    "workHint": "Pick a pedestal, any pedestal:",
+    "workNote": "Every project comes with the full story: context, problem, process, my role and the receipts.",
+    "found": "You found the beacon. Dramatic, right?",
+    "locked": "The beacon is napping until you’ve visited all four stations.",
+    "avatar": {
+      "skin": "#B27B57",
+      "hair": "#1E1620",
+      "top": "#263044",
+      "bottom": "#263044",
+      "shoes": "#171A44",
+      "lips": "#B5647A",
+      "inner": "#3A2F4A"
+    },
+    "sparkHints": {
+      "walk": "Free one. Just walk into it. I believe in you.",
+      "flee": "This one has commitment issues. Corner it at the island’s edge.",
+      "jump": "Out of reach? Jump for it (Space or the Jump button).",
+      "gate": "Sleeping until you’ve discovered the Gallery. Don’t wake it early.",
+      "timed": "It wakes when you get close and vanishes in seconds. Sprint!",
+      "still": "Be still near the island’s center. Like a plant.",
+      "blink": "It dodges you three times. It’s a diva."
+    },
+    "toasts": {
+      "start": "Follow the glowing rings. They’re friendly.",
+      "discovered": "{n}: discovered. Smooth.",
+      "awake": "The beacon just woke up. Go find the light.",
+      "complete": "World complete. You beautiful explorer.",
+      "appeared": "Something just appeared…",
+      "allSparks": "All sparks found. Thorough. I like that."
+    },
+    "finale": {
+      "title": "THE END",
+      "sub": "…or the start of something we build together.",
+      "cta": "Say hello",
+      "again": "Keep exploring"
+    },
+    "hq": {
+      "images": []
+    }
+  }
+}

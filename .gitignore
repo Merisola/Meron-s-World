@@ -1,0 +1,23 @@
+node_modules/
+dist/
+dist-test/
+test-results/
+playwright-report/
+temp/
+
+# Internal agent notes and the pre-migration copy.
+AGENTS.md
+Meron*World (5).html
+
+# OS noise.
+.DS_Store
+Thumbs.db
+
+# Local secrets. Never commit these.
+.env
+.env.*
+!.env.example
+supabase/functions/.env
+supabase/functions/.env.*
+!supabase/functions/.env.example
+supabase/.temp/

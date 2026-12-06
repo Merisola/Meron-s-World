@@ -1,0 +1,47 @@
+{
+  "name": "merons-world",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Meron's World — a single-file 3D portfolio built with Vite, TypeScript and Tailwind CSS.",
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "typecheck": "tsc --noEmit",
+    "verify:plain": "node scripts/verify-plain.mjs",
+    "mcp:sync": "node scripts/sync-mcp-content.mjs",
+    "mcp:check": "node scripts/sync-mcp-content.mjs --check",
+    "backend:env": "node scripts/init-backend-env.mjs",
+    "prebuild": "npm run verify:plain && npm run mcp:check && npm run typecheck",
+    "build": "vite build",
+    "postbuild": "node scripts/check-dist.mjs dist",
+    "check:dist": "node scripts/check-dist.mjs dist",
+    "build:test": "vite build --mode test --outDir dist-test && npm run check:dist:test",
+    "check:dist:test": "node scripts/check-dist.mjs dist-test --test",
+    "preview": "vite preview",
+    "test:scaffold": "node scripts/test-raw-escape.mjs",
+    "test:backend": "node scripts/test-backend.mjs",
+    "pretest:e2e": "npm run build && npm run build:test",
+    "test:e2e": "playwright test"
+  },
+  "dependencies": {
+    "gsap": "3.12.5",
+    "three": "0.128.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.2",
+    "@types/node": "22.20.7",
+    "@types/three": "0.128.0",
+    "autoprefixer": "10.7.1",
+    "linkedom": "0.18.15",
+    "pixelmatch": "8.0.0",
+    "pngjs": "7.0.0",
+    "postcss": "8.5.34",
+    "tailwindcss": "3.3.2",
+    "typescript": "5.9.3",
+    "vite": "7.3.8",
+    "vite-plugin-singlefile": "2.3.4"
+  }
+}
